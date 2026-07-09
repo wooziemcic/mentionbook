@@ -8,6 +8,36 @@ from src.ui.match_windows import is_complete_match_window
 from src.utils.datetime_utils import format_new_york_datetime, to_new_york_time
 
 
+def _add_timeline_marker(
+    fig: go.Figure,
+    *,
+    x_value: object,
+    label: str,
+    line_color: str,
+) -> None:
+    fig.add_shape(
+        type="line",
+        xref="x",
+        yref="paper",
+        x0=x_value,
+        x1=x_value,
+        y0=0,
+        y1=1,
+        line=dict(color=line_color, width=1, dash="dot"),
+    )
+    fig.add_annotation(
+        x=x_value,
+        y=1,
+        xref="x",
+        yref="paper",
+        text=label,
+        showarrow=False,
+        yshift=10,
+        font=dict(color="#A9B7C6", size=10),
+        align="center",
+    )
+
+
 def yes_probability_timeline(
     candles_df: pd.DataFrame,
     title: str | None = None,
@@ -95,22 +125,16 @@ def yes_probability_timeline(
     if is_complete_match_window(match_window):
         kickoff_display = to_new_york_time(match_window["kickoff_time"])
         end_display = to_new_york_time(match_window["match_end_time"])
-        fig.add_vline(
-            x=kickoff_display,
-            line_width=1,
-            line_dash="dot",
+        _add_timeline_marker(
+            fig,
+            x_value=kickoff_display,
+            label="MATCH KICKOFF",
             line_color="rgba(126, 243, 197, 0.70)",
-            annotation_text="MATCH KICKOFF",
-            annotation_font_color="#A9B7C6",
-            annotation_font_size=10,
         )
-        fig.add_vline(
-            x=end_display,
-            line_width=1,
-            line_dash="dot",
+        _add_timeline_marker(
+            fig,
+            x_value=end_display,
+            label="MATCH END",
             line_color="rgba(169, 183, 198, 0.58)",
-            annotation_text="MATCH END",
-            annotation_font_color="#A9B7C6",
-            annotation_font_size=10,
         )
     return fig

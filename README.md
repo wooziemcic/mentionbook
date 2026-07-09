@@ -22,7 +22,7 @@ UTC is the canonical storage timezone for raw JSON and processed Parquet. The UI
 
 The historical Streamlit UI reads local Parquet data and uses cached filtered candle loading for individual mention timelines. For active/current markets, MentionBook can also fetch a read-only live market snapshot from the Kalshi public REST API. Live values are separate current-state snapshots; they do not replace or mutate local historical analytics.
 
-Completed-match timeline windows are maintained separately in `data/source/tournament/match_windows.json`. These records use official FIFA Match Centre / FIFA public API timing information, keep UTC as the canonical internal timezone, and are converted to `America/New_York` only for presentation. Match-only chart filtering is a UI view over local candle history; the full candle history remains stored and available. MentionBook does not infer a match-end timestamp when an authoritative wall-clock end time is unavailable.
+Completed-match timeline windows are maintained separately in `data/source/tournament/match_windows.json`. The source covers all 31 maintained knockout slots from the Round of 32 through the Final. Kickoff times come from the FIFA calendar API, and completed-match conclusion boundaries come from FIFA timeline `Match end` events. Future or unresolved slots with known kickoff times remain `kickoff_only` until a trusted `Match end` event exists. UTC stays canonical internally and the UI converts timestamps to `America/New_York` only for presentation. Match-only chart filtering is a UI view over local candle history; the full candle history remains stored and available.
 
 ## Analytics Methodology
 
@@ -41,7 +41,7 @@ This means not every probability observation is a trade. MentionBook distinguish
 
 Probability changes are shown in percentage points, not percent returns.
 
-When a completed match has both an official kickoff timestamp and an authoritative match-end timestamp, Mention Detail can default the chart to a `MATCH` view showing only observations from kickoff through match conclusion. `FULL HISTORY` remains available and preserves the complete market lifecycle. Existing summary metrics such as first observed, peak, low, and net move remain full-history analytics unless explicitly labeled otherwise.
+When a completed match has both an official kickoff timestamp and a FIFA timeline `Match end` timestamp, Mention Detail can default the chart to a `MATCH` view showing only observations from kickoff through match conclusion. `FULL HISTORY` remains available and preserves the complete market lifecycle. Existing summary metrics such as first observed, peak, low, and net move remain full-history analytics unless explicitly labeled otherwise.
 
 ## Match Replay Pitch
 

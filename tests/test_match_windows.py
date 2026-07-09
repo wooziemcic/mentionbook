@@ -1,5 +1,8 @@
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 import pandas as pd
 
 from src.ui.match_windows import (
@@ -13,6 +16,10 @@ from src.ui.match_windows import (
     parse_match_window_record,
 )
 from src.utils.datetime_utils import format_new_york_datetime
+
+
+MATCH_WINDOWS_SOURCE = Path("data/source/tournament/match_windows.json")
+KNOCKOUT_SOURCE = Path("data/source/tournament/knockout_matches.json")
 
 
 def _complete_window() -> dict:
@@ -113,3 +120,55 @@ def test_new_york_display_conversion_remains_correct() -> None:
         format_new_york_datetime(pd.Timestamp("2026-07-04T20:00:00Z"))
         == "Jul 04, 2026 - 04:00 PM EDT"
     )
+
+
+def test_source_windows_cover_every_maintained_knockout_slot() -> None:
+    windows_payload = json.loads(MATCH_WINDOWS_SOURCE.read_text(encoding="utf-8"))
+    knockout_payload = json.loads(KNOCKOUT_SOURCE.read_text(encoding="utf-8"))
+
+    window_ids = {record["match_id"] for record in windows_payload["windows"]}
+    knockout_ids = {record["match_id"] for record in knockout_payload["matches"]}
+
+    assert len(knockout_ids) == 31
+    assert window_ids == knockout_ids
+
+
+def test_source_windows_have_expected_completed_and_future_counts() -> None:
+    payload = json.loads(MATCH_WINDOWS_SOURCE.read_text(encoding="utf-8"))
+    statuses = [record["window_status"] for record in payload["windows"]]
+
+    assert statuses.count("complete") == 24
+    assert statuses.count("kickoff_only") == 7
+    assert statuses.count("unavailable") == 0
+    assert payload["metadata"]["window_status_counts"] == {
+        "complete": 24,
+        "kickoff_only": 7,
+        "unavailable": 0,
+    }
+
+
+def test_completed_source_windows_have_trusted_boundaries() -> None:
+    payload = json.loads(MATCH_WINDOWS_SOURCE.read_text(encoding="utf-8"))
+    completed = [
+        parse_match_window_record(record)
+        for record in payload["windows"]
+        if record["window_status"] == "complete"
+    ]
+
+    assert completed
+    for window in completed:
+        assert window["kickoff_time"] is not None
+        assert window["match_end_time"] is not None
+        assert window["match_end_time"] > window["kickoff_time"]
+        assert str(window["kickoff_time"].tzinfo) == "UTC"
+        assert str(window["match_end_time"].tzinfo) == "UTC"
+
+
+def test_round_of_16_source_window_is_complete_after_fifa_timeline_enrichment() -> None:
+    window = get_match_window("r16_01")
+
+    assert window is not None
+    assert window["window_status"] == "complete"
+    assert window["fifa_match_id"] == "400021530"
+    assert window["kickoff_time"] == pd.Timestamp("2026-07-04T17:00:00Z")
+    assert window["match_end_time"] == pd.Timestamp("2026-07-04T19:03:49.161Z")
