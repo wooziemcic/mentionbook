@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.env
+.venv/
+venv/
+
+data/raw/*
+data/cache/*
+
+!data/raw/.gitkeep
+!data/cache/.gitkeep
+
+.streamlit/secrets.toml
+
+.DS_Store
+Thumbs.db
+# Local logs
+*.log

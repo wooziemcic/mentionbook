@@ -1,0 +1,39 @@
+{
+  "source_note": "Maintained local fixture source for MentionBook Phase 4. It encodes the primary FIFA World Cup 2026 knockout navigation bracket available on 2026-07-09. Team-pair rows are included only where the fixture participants are known locally; semifinal and final participants are preserved as TBD. Scores and winners are intentionally null because MentionBook does not infer football results from Kalshi mention markets.",
+  "matches": [
+    {"match_id": "r32_01", "round": "r32", "round_order": 1, "scheduled_time": "2026-06-28T00:00:00Z", "team_1": "South Africa", "team_2": "Canada", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_02", "round": "r32", "round_order": 1, "scheduled_time": "2026-06-29T00:00:00Z", "team_1": "Netherlands", "team_2": "Morocco", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_03", "round": "r32", "round_order": 1, "scheduled_time": "2026-06-29T00:00:00Z", "team_1": "Germany", "team_2": "Paraguay", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_04", "round": "r32", "round_order": 1, "scheduled_time": "2026-06-30T00:00:00Z", "team_1": "France", "team_2": "Sweden", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_05", "round": "r32", "round_order": 1, "scheduled_time": "2026-06-30T00:00:00Z", "team_1": "Ivory Coast", "team_2": "Norway", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_06", "round": "r32", "round_order": 1, "scheduled_time": "2026-06-29T00:00:00Z", "team_1": "Brazil", "team_2": "Japan", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_07", "round": "r32", "round_order": 1, "scheduled_time": "2026-06-30T00:00:00Z", "team_1": "Mexico", "team_2": "Ecuador", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_08", "round": "r32", "round_order": 1, "scheduled_time": "2026-07-01T00:00:00Z", "team_1": "England", "team_2": "DR Congo", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_09", "round": "r32", "round_order": 1, "scheduled_time": "2026-07-01T00:00:00Z", "team_1": "United States", "team_2": "Bosnia and Herzegovina", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_10", "round": "r32", "round_order": 1, "scheduled_time": "2026-07-01T00:00:00Z", "team_1": "Belgium", "team_2": "Senegal", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_11", "round": "r32", "round_order": 1, "scheduled_time": "2026-07-02T00:00:00Z", "team_1": "Portugal", "team_2": "Croatia", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_12", "round": "r32", "round_order": 1, "scheduled_time": "2026-07-02T00:00:00Z", "team_1": "Spain", "team_2": "Austria", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_13", "round": "r32", "round_order": 1, "scheduled_time": "2026-07-03T00:00:00Z", "team_1": "Argentina", "team_2": "Cape Verde", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_14", "round": "r32", "round_order": 1, "scheduled_time": "2026-07-03T00:00:00Z", "team_1": "Australia", "team_2": "Egypt", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_15", "round": "r32", "round_order": 1, "scheduled_time": "2026-07-02T00:00:00Z", "team_1": "Switzerland", "team_2": "Algeria", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r32_16", "round": "r32", "round_order": 1, "scheduled_time": "2026-07-03T00:00:00Z", "team_1": "Colombia", "team_2": "Ghana", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+
+    {"match_id": "r16_01", "round": "r16", "round_order": 2, "scheduled_time": "2026-07-04T00:00:00Z", "team_1": "Canada", "team_2": "Morocco", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r16_02", "round": "r16", "round_order": 2, "scheduled_time": "2026-07-04T00:00:00Z", "team_1": "Paraguay", "team_2": "France", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r16_03", "round": "r16", "round_order": 2, "scheduled_time": "2026-07-05T00:00:00Z", "team_1": "Brazil", "team_2": "Norway", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r16_04", "round": "r16", "round_order": 2, "scheduled_time": "2026-07-05T00:00:00Z", "team_1": "Mexico", "team_2": "England", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r16_05", "round": "r16", "round_order": 2, "scheduled_time": "2026-07-06T00:00:00Z", "team_1": "United States", "team_2": "Belgium", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r16_06", "round": "r16", "round_order": 2, "scheduled_time": "2026-07-06T00:00:00Z", "team_1": "Portugal", "team_2": "Spain", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r16_07", "round": "r16", "round_order": 2, "scheduled_time": "2026-07-07T00:00:00Z", "team_1": "Argentina", "team_2": "Egypt", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "r16_08", "round": "r16", "round_order": 2, "scheduled_time": "2026-07-07T00:00:00Z", "team_1": "Switzerland", "team_2": "Colombia", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+
+    {"match_id": "qf_01", "round": "qf", "round_order": 3, "scheduled_time": "2026-07-09T00:00:00Z", "team_1": "France", "team_2": "Morocco", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "qf_02", "round": "qf", "round_order": 3, "scheduled_time": "2026-07-11T00:00:00Z", "team_1": "Norway", "team_2": "England", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "qf_03", "round": "qf", "round_order": 3, "scheduled_time": "2026-07-10T00:00:00Z", "team_1": "Spain", "team_2": "Belgium", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+    {"match_id": "qf_04", "round": "qf", "round_order": 3, "scheduled_time": "2026-07-11T00:00:00Z", "team_1": "Argentina", "team_2": "Switzerland", "team_1_score": null, "team_2_score": null, "status": "fixture_known", "winner": null},
+
+    {"match_id": "sf_01", "round": "sf", "round_order": 4, "scheduled_time": "2026-07-14T00:00:00Z", "team_1": "TBD", "team_2": "TBD", "team_1_score": null, "team_2_score": null, "status": "unresolved", "winner": null},
+    {"match_id": "sf_02", "round": "sf", "round_order": 4, "scheduled_time": "2026-07-15T00:00:00Z", "team_1": "TBD", "team_2": "TBD", "team_1_score": null, "team_2_score": null, "status": "unresolved", "winner": null},
+    {"match_id": "f_01", "round": "f", "round_order": 5, "scheduled_time": "2026-07-19T00:00:00Z", "team_1": "TBD", "team_2": "TBD", "team_1_score": null, "team_2_score": null, "status": "unresolved", "winner": null}
+  ]
+}

@@ -1,0 +1,9 @@
+streamlit
+httpx
+pandas
+polars
+pyarrow
+plotly
+python-dotenv
+pydantic
+pytest

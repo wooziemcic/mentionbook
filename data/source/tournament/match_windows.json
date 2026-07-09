@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "description": "Maintained official FIFA timing references for MentionBook match-window chart views.",
+    "canonical_timezone": "UTC",
+    "source_note": "Kickoff times and match status were checked against FIFA Match Centre and FIFA public API. Exact wall-clock match-end timestamps were not present in the accessible FIFA public payloads for these completed fixtures, so completed fixtures are marked kickoff_only until an authoritative end timestamp is maintained.",
+    "fifa_api_base": "https://api.fifa.com/api/v3/live/football/17/285023"
+  },
+  "windows": [
+    {
+      "match_id": "r16_01",
+      "fifa_match_id": "400021530",
+      "kickoff_time": "2026-07-04T17:00:00Z",
+      "match_end_time": null,
+      "window_source": "FIFA Match Centre / FIFA public API",
+      "window_status": "kickoff_only"
+    },
+    {
+      "match_id": "r16_02",
+      "fifa_match_id": "400021533",
+      "kickoff_time": "2026-07-04T21:00:00Z",
+      "match_end_time": null,
+      "window_source": "FIFA Match Centre / FIFA public API",
+      "window_status": "kickoff_only"
+    },
+    {
+      "match_id": "r16_03",
+      "fifa_match_id": "400021532",
+      "kickoff_time": "2026-07-05T20:00:00Z",
+      "match_end_time": null,
+      "window_source": "FIFA Match Centre / FIFA public API",
+      "window_status": "kickoff_only"
+    },
+    {
+      "match_id": "r16_04",
+      "fifa_match_id": "400021531",
+      "kickoff_time": "2026-07-06T01:00:00Z",
+      "match_end_time": null,
+      "window_source": "FIFA Match Centre / FIFA public API",
+      "window_status": "kickoff_only"
+    },
+    {
+      "match_id": "r16_05",
+      "fifa_match_id": "400021534",
+      "kickoff_time": "2026-07-07T00:00:00Z",
+      "match_end_time": null,
+      "window_source": "FIFA Match Centre / FIFA public API",
+      "window_status": "kickoff_only"
+    },
+    {
+      "match_id": "r16_06",
+      "fifa_match_id": "400021529",
+      "kickoff_time": "2026-07-06T19:00:00Z",
+      "match_end_time": null,
+      "window_source": "FIFA Match Centre / FIFA public API",
+      "window_status": "kickoff_only"
+    },
+    {
+      "match_id": "r16_07",
+      "fifa_match_id": "400021528",
+      "kickoff_time": "2026-07-07T16:00:00Z",
+      "match_end_time": null,
+      "window_source": "FIFA Match Centre / FIFA public API",
+      "window_status": "kickoff_only"
+    },
+    {
+      "match_id": "r16_08",
+      "fifa_match_id": "400021535",
+      "kickoff_time": "2026-07-07T20:00:00Z",
+      "match_end_time": null,
+      "window_source": "FIFA Match Centre / FIFA public API",
+      "window_status": "kickoff_only"
+    },
+    {
+      "match_id": "qf_01",
+      "fifa_match_id": "400021536",
+      "kickoff_time": "2026-07-09T20:00:00Z",
+      "match_end_time": null,
+      "window_source": "FIFA Match Centre / FIFA public API",
+      "window_status": "kickoff_only"
+    }
+  ]
+}
